@@ -88,4 +88,4 @@ Issues and pull requests are welcome. The whole GUI is a single file (`forge9_gu
 
 ## License
 
-Choose a license for this repository (e.g. MIT) and add a `LICENSE` file.
+GNU GENERAL PUBLIC LICENSE Version 3
